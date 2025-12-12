@@ -1,0 +1,44 @@
+# Data files (too large for GitHub)
+data/ice_mask/*.gpkg
+data/ice_mask/*.shp
+data/ice_mask/*.shx
+data/ice_mask/*.dbf
+data/ice_mask/*.prj
+data/processed/**/*.tif
+data/processed/**/*.xml
+data/processed/**/*.shp
+data/processed/**/*.shx
+data/processed/**/*.dbf
+data/processed/**/*.prj
+data/processed/**/*.cpg
+
+# Model files (can be large)
+models/*.h5
+models/*.pkl
+models/*.save
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

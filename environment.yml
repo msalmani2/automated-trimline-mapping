@@ -1,0 +1,27 @@
+name: greenland-classification
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - numpy
+  - pandas
+  - scikit-learn
+  - geopandas
+  - rasterio
+  - pyproj
+  - shapely
+  - fiona
+  - gdal
+  - geemap
+  - earthengine-api
+  - matplotlib
+  - seaborn
+  - tqdm
+  - pip
+  - pip:
+    - tensorflow  # Optional, for neural network models if needed
+
